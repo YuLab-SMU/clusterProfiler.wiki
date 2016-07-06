@@ -1,8 +1,9 @@
 + [Could not find function](https://github.com/GuangchuangYu/ggtree/wiki/FAQ#could-not-find-function)
++ [No term enriched](https://github.com/GuangchuangYu/clusterProfiler/wiki/FAQ#no-term-enriched)
 
 # Could not find function 
 
-see <https://github.com/GuangchuangYu/ggtree/wiki/FAQ#could-not-find-function>.
+See <https://github.com/GuangchuangYu/ggtree/wiki/FAQ#could-not-find-function>.
 
 # No term enriched
 
