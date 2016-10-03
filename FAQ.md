@@ -3,7 +3,7 @@
 
 # Could not find function 
 
-See <https://github.com/GuangchuangYu/ggtree/wiki/FAQ#could-not-find-function>.
+See <https://guangchuangyu.github.io/ggtree/faq/#could-not-find-function>.
 
 # No term enriched
 
